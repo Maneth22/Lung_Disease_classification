@@ -1,0 +1,162 @@
+{
+  "protocol": {
+    "folds": 5,
+    "split": "by patient",
+    "epochs": 30,
+    "seed": 42,
+    "recordings": 917,
+    "patients": 123
+  },
+  "models": {
+    "majority_class": {
+      "accuracy": 0.865,
+      "balanced_accuracy": 0.167,
+      "macro_f1": 0.155,
+      "macro_f1_per_fold": [
+        0.154,
+        0.153,
+        0.155,
+        0.155,
+        0.155
+      ],
+      "per_class": {
+        "Bronchiectasis": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 16.0
+        },
+        "Bronchiolitis": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 13.0
+        },
+        "COPD": {
+          "precision": 0.865,
+          "recall": 1.0,
+          "f1-score": 0.927,
+          "support": 793.0
+        },
+        "Healthy": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 35.0
+        },
+        "Pneumonia": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 37.0
+        },
+        "URTI": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 23.0
+        }
+      }
+    },
+    "logistic_regression": {
+      "accuracy": 0.606,
+      "balanced_accuracy": 0.357,
+      "macro_f1": 0.249,
+      "macro_f1_per_fold": [
+        0.244,
+        0.257,
+        0.199,
+        0.277,
+        0.269
+      ],
+      "per_class": {
+        "Bronchiectasis": {
+          "precision": 0.069,
+          "recall": 0.312,
+          "f1-score": 0.114,
+          "support": 16.0
+        },
+        "Bronchiolitis": {
+          "precision": 0.06,
+          "recall": 0.231,
+          "f1-score": 0.095,
+          "support": 13.0
+        },
+        "COPD": {
+          "precision": 0.952,
+          "recall": 0.651,
+          "f1-score": 0.773,
+          "support": 793.0
+        },
+        "Healthy": {
+          "precision": 0.104,
+          "recall": 0.286,
+          "f1-score": 0.153,
+          "support": 35.0
+        },
+        "Pneumonia": {
+          "precision": 0.17,
+          "recall": 0.486,
+          "f1-score": 0.252,
+          "support": 37.0
+        },
+        "URTI": {
+          "precision": 0.078,
+          "recall": 0.174,
+          "f1-score": 0.108,
+          "support": 23.0
+        }
+      }
+    },
+    "transformer": {
+      "accuracy": 0.686,
+      "balanced_accuracy": 0.393,
+      "macro_f1": 0.297,
+      "macro_f1_per_fold": [
+        0.271,
+        0.292,
+        0.324,
+        0.257,
+        0.299
+      ],
+      "per_class": {
+        "Bronchiectasis": {
+          "precision": 0.094,
+          "recall": 0.312,
+          "f1-score": 0.145,
+          "support": 16.0
+        },
+        "Bronchiolitis": {
+          "precision": 0.103,
+          "recall": 0.308,
+          "f1-score": 0.154,
+          "support": 13.0
+        },
+        "COPD": {
+          "precision": 0.948,
+          "recall": 0.739,
+          "f1-score": 0.831,
+          "support": 793.0
+        },
+        "Healthy": {
+          "precision": 0.093,
+          "recall": 0.257,
+          "f1-score": 0.136,
+          "support": 35.0
+        },
+        "Pneumonia": {
+          "precision": 0.288,
+          "recall": 0.568,
+          "f1-score": 0.382,
+          "support": 37.0
+        },
+        "URTI": {
+          "precision": 0.108,
+          "recall": 0.174,
+          "f1-score": 0.133,
+          "support": 23.0
+        }
+      }
+    }
+  }
+}

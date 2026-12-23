@@ -1,0 +1,13 @@
+# Data, features and weights stay out of Git: download the dataset yourself (see README)
+data/
+cache/
+*.wav
+*.zip
+*.npy
+*.npz
+*.pt
+*.pth
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
